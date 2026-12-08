@@ -1,3 +1,5 @@
-# MayBi для Windows
+# MayBi Releases
 
-Здесь публикуются установщики и описания обновлений MayBi. Выпуски появятся на странице [Releases](https://github.com/dimoniktopik229-web/MayBi-Releases/releases).
+Installers and release notes for MayBi (Windows). The app checks this repository for updates and installs them automatically.
+
+Download the latest `MayBi-win-x64-Setup.exe` from [Releases](../../releases/latest).
